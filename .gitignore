@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/__pycache__/
+backend/venv/
+cap-env/
+
+backend/serviceAccountKey.json
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Build files
+frontend/build/
+frontend/dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+
+# Firebase
+firebase-debug.log
+firestore-debug.log
+
+# Logs
+*.log
+npm-debug.log*
